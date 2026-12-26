@@ -20,7 +20,24 @@ export default function MerryChristmasPage() {
         ← Back to Penkridge Dog Services
       </a>
 
-      <article className="rounded-2xl border border-border bg-card p-8 shadow-sm">
+      
+<article className="relative isolate overflow-hidden rounded-2xl border border-border bg-card p-8 shadow-sm">
+  <div className={styles.messageSnowfall} aria-hidden="true">
+    {Array.from({ length: 28 }, (_, i) => (
+      <span
+        key={i}
+        className={styles.messageFlake}
+        style={{
+          left: `${(i * 37 + 5) % 100}%`,
+          width: `${3 + (i % 5)}px`,
+          animationDuration: `${12 + (i % 9)}s`,
+          animationDelay: `-${(i * 3.7) % 18}s`,
+          opacity: 0.4 + (i % 4) * 0.12,
+        }}
+      />
+    ))}
+  </div>
+
         <h1 className="text-4xl font-bold mb-6 text-center">
           Merry Christmas from Our Home to Yours 🎄🐾
         </h1>
@@ -40,14 +57,7 @@ export default function MerryChristmasPage() {
         </div>
 
         <div className="relative overflow-hidden rounded-2xl bg-gradient-to-b from-sky-100 to-white p-8 text-center">
-          <div className="absolute inset-0 pointer-events-none">
-            <div className={styles.snow + " " + styles["snow-1"]}></div>
-            <div className={styles.snow + " " + styles["snow-2"]}></div>
-            <div className={styles.snow + " " + styles["snow-3"]}></div>
-            <div className={styles.snow + " " + styles["snow-4"]}></div>
-            <div className={styles.snow + " " + styles["snow-5"]}></div>
-            <div className={styles.snow + " " + styles["snow-6"]}></div>
-          </div>
+          
 
           <div className="relative space-y-6 text-lg leading-relaxed">
             <p>

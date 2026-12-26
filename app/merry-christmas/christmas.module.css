@@ -53,3 +53,46 @@
     transform: translateY(300px);
   }
 }
+
+
+.messageSnowfall {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.messageFlake {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  animation: messageFall linear infinite;
+}
+
+.messageFlake::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  width: 100%;
+  aspect-ratio: 1;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 0 5px rgba(100, 150, 180, 0.4);
+}
+
+@keyframes messageFall {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(20px, calc(100% + 15px), 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .messageSnowfall {
+    display: none;
+  }
+}
