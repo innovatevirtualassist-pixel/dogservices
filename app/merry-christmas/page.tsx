@@ -65,6 +65,20 @@ export default function MerryChristmasPage() {
             </p>
 
             <p>
+              Christmas can also be a difficult time for those spending
+              it on their own, missing loved ones who are no longer
+              with us, or remembering their precious doggies in heaven.
+            </p>
+
+            <p>
+              If Christmas feels a little quieter or different this year,
+              please know that you are in our thoughts too.
+              May the beautiful memories you shared bring you warmth
+              and comfort, and may you find moments of peace and
+              kindness during this festive season. ❤️
+            </p>
+
+            <p>
               From our home to yours, we wish you a peaceful Christmas
               filled with warmth, love and happy memories.
             </p>
