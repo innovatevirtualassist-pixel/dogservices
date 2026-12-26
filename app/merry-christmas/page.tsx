@@ -1,3 +1,4 @@
+import styles from "./christmas.module.css"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -39,12 +40,12 @@ export default function MerryChristmasPage() {
 
         <div className="relative overflow-hidden rounded-2xl bg-gradient-to-b from-sky-100 to-white p-8 text-center">
           <div className="absolute inset-0 pointer-events-none">
-            <div className="snow snow-1"></div>
-            <div className="snow snow-2"></div>
-            <div className="snow snow-3"></div>
-            <div className="snow snow-4"></div>
-            <div className="snow snow-5"></div>
-            <div className="snow snow-6"></div>
+            <div className={styles.snow + " " + styles["snow-1"]}></div>
+            <div className={styles.snow + " " + styles["snow-2"]}></div>
+            <div className={styles.snow + " " + styles["snow-3"]}></div>
+            <div className={styles.snow + " " + styles["snow-4"]}></div>
+            <div className={styles.snow + " " + styles["snow-5"]}></div>
+            <div className={styles.snow + " " + styles["snow-6"]}></div>
           </div>
 
           <p className="relative text-lg">
@@ -67,64 +68,6 @@ export default function MerryChristmasPage() {
           </a>
         </div>
       </article>
-
-      <style jsx>{`
-        .snow {
-          position: absolute;
-          top: -10px;
-          width: 8px;
-          height: 8px;
-          background: white;
-          border-radius: 9999px;
-          opacity: 0.85;
-          animation: fall linear infinite;
-        }
-
-        .snow-1 {
-          left: 10%;
-          animation-duration: 8s;
-          animation-delay: 0s;
-        }
-
-        .snow-2 {
-          left: 25%;
-          animation-duration: 10s;
-          animation-delay: 1s;
-        }
-
-        .snow-3 {
-          left: 40%;
-          animation-duration: 7s;
-          animation-delay: 2s;
-        }
-
-        .snow-4 {
-          left: 60%;
-          animation-duration: 9s;
-          animation-delay: 0.5s;
-        }
-
-        .snow-5 {
-          left: 75%;
-          animation-duration: 11s;
-          animation-delay: 1.5s;
-        }
-
-        .snow-6 {
-          left: 90%;
-          animation-duration: 8.5s;
-          animation-delay: 2.5s;
-        }
-
-        @keyframes fall {
-          from {
-            transform: translateY(-10px);
-          }
-          to {
-            transform: translateY(300px);
-          }
-        }
-      `}</style>
     </main>
   )
 }
