@@ -1,3 +1,4 @@
+import ChristmasSeason from "./christmas-season"
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
 import { LocalSeo } from "@/components/seo/localseo"
@@ -13,6 +14,43 @@ export default function Home() {
     <>
       <Header />
       <main>
+        
+        <ChristmasSeason>
+<section id="christmas-homepage" className="bg-emerald-950 text-white px-6 py-12 md:py-16">
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+            <div className="text-center md:text-left">
+              <h2 className="text-4xl md:text-5xl font-bold mb-6">
+                Merry Christmas! 🎄🐾
+              </h2>
+              <p className="text-2xl font-semibold mb-6">
+                From Penkridge Dog Services
+              </p>
+              <p className="text-lg leading-relaxed mb-4">
+                Wishing all our lovely doggies and their families a wonderful
+                Christmas and a happy, peaceful New Year.
+              </p>
+              <p className="text-lg leading-relaxed mb-8">
+                Thank you for all your support this year.
+                Here's to more adventures, cuddles and wagging tails in 2027!
+              </p>
+              <a
+                href="/merry-christmas"
+                className="inline-block rounded-xl bg-yellow-400 px-7 py-4 font-semibold text-emerald-950 hover:bg-yellow-300 transition"
+              >
+                Read our Christmas message
+              </a>
+            </div>
+            <div className="overflow-hidden rounded-2xl shadow-xl">
+              <img
+                src="/images/merry-christmas-dog.jpg"
+                alt="Christmas greetings from Penkridge Dog Services"
+                className="w-full h-auto"
+              />
+            </div>
+          </div>
+        </section>
+</ChristmasSeason>
+
         <Hero />
         <LocalSeo />
         <Services />
