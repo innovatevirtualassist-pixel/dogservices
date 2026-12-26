@@ -22,12 +22,13 @@ export default function MerryChristmasPage() {
 
       <article className="rounded-2xl border border-border bg-card p-8 shadow-sm">
         <h1 className="text-4xl font-bold mb-6 text-center">
-          Merry Christmas from Penkridge Dog Services 🎄🐶
+          Merry Christmas from Our Home to Yours 🎄🐾
         </h1>
 
-        <p className="text-lg text-center mb-8">
-          Wishing all of our lovely doggies and their families a very Merry
-          Christmas and a happy, peaceful holiday season.
+        <p className="text-lg text-center leading-relaxed mb-8">
+          As another year draws to a close, I would like to take a moment
+          to thank all the wonderful families who have trusted me with
+          the care of their beloved dogs.
         </p>
 
         <div className="overflow-hidden rounded-2xl mb-8">
@@ -48,25 +49,45 @@ export default function MerryChristmasPage() {
             <div className={styles.snow + " " + styles["snow-6"]}></div>
           </div>
 
-          <p className="relative text-lg">
-            Thank you for all your support this year. It has been such a joy
-            caring for your wonderful dogs, enjoying walks, playtime and cuddles
-            along the way.
-          </p>
+          <div className="relative space-y-6 text-lg leading-relaxed">
+            <p>
+              Every wagging tail, muddy paw, playful moment and quiet
+              cuddle has made this year a little more special.
+              Getting to know each dog’s unique personality and
+              welcoming them into our home has been a genuine privilege.
+            </p>
 
-          <p className="relative mt-4 text-lg">
-            Here’s to a cosy Christmas, wagging tails and a fantastic New Year! ❤️
-          </p>
+            <p>
+              Christmas is a time to appreciate the little things in life —
+              the comfort of home, the company of those we love and,
+              of course, our four-legged companions who bring us so much
+              unconditional love and happiness.
+            </p>
+
+            <p>
+              From our home to yours, we wish you a peaceful Christmas
+              filled with warmth, love and happy memories.
+            </p>
+
+            <p>
+              Here’s to more adventures, muddy paws and wagging tails
+              in 2027!
+            </p>
+
+            <p className="pt-4">
+              With love and warmest wishes,
+            </p>
+
+            <p className="text-2xl font-semibold text-emerald-900">
+              Michael, Maria &amp; Evie 🐾
+            </p>
+
+            <p className="text-sm font-medium">
+              Penkridge Dog Services
+            </p>
+          </div>
         </div>
 
-        <div className="mt-8 text-center">
-          <a
-            href="/contact"
-            className="inline-block rounded-xl bg-emerald-800 px-6 py-3 font-semibold text-white transition hover:bg-emerald-900"
-          >
-            Contact Penkridge Dog Services
-          </a>
-        </div>
       </article>
     </main>
   )
