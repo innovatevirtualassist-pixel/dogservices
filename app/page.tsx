@@ -1,3 +1,4 @@
+import snowStyles from "./merry-christmas/christmas.module.css"
 import ChristmasSeason from "./christmas-season"
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
@@ -16,7 +17,24 @@ export default function Home() {
       <main>
         
         <ChristmasSeason>
-<section id="christmas-homepage" className="bg-emerald-950 text-white px-6 py-12 md:py-16">
+
+<section id="christmas-homepage" className="relative isolate overflow-hidden bg-emerald-950 text-white px-6 py-12 md:py-16">
+  <div className="absolute inset-0 pointer-events-none z-20 motion-reduce:hidden" aria-hidden="true">
+    {Array.from({ length: 30 }, (_, i) => (
+      <span
+        key={i}
+        className={snowStyles.snow}
+        style={{
+          left: `${(i * 37 + 5) % 100}%`,
+          width: `${3 + (i % 5)}px`,
+          height: `${3 + (i % 5)}px`,
+          animationDuration: `${8 + (i % 7)}s`,
+          animationDelay: `-${(i * 2.7) % 12}s`,
+        }}
+      />
+    ))}
+  </div>
+
           <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
             <div className="text-center md:text-left">
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
